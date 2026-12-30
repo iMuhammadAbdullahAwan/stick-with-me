@@ -1,0 +1,228 @@
+{
+  "data": {
+    "train": 3673,
+    "test": 3640,
+    "copies_removed": 22,
+    "empty_outlines_dropped": 14
+  },
+  "cutting": [
+    {
+      "method": "Average outline",
+      "mean_IoU": 0.5026088397272778,
+      "low": 0.4972170610697,
+      "high": 0.5076396274540256,
+      "median": 0.5160805156391458,
+      "under_80": 0.9793956043956044,
+      "file_MB": null,
+      "ms_per_look_1_CPU": null
+    },
+    {
+      "method": "GrabCut (600 photos)",
+      "mean_IoU": 0.533758067441718,
+      "low": 0.5040147936533329,
+      "high": 0.5627897189732348,
+      "median": 0.619962864102575,
+      "under_80": 0.6466666666666666,
+      "file_MB": null,
+      "ms_per_look_1_CPU": null
+    },
+    {
+      "method": "PetCut small, one look",
+      "mean_IoU": 0.9545171222889415,
+      "low": 0.951620366979243,
+      "high": 0.95743802635195,
+      "median": 0.9855019309863398,
+      "under_80": 0.04835164835164835,
+      "file_MB": 2.212107,
+      "ms_per_look_1_CPU": 22.23641872406006
+    },
+    {
+      "method": "PetCut small, two looks",
+      "mean_IoU": 0.9603428298295245,
+      "low": 0.9576007006345922,
+      "high": 0.9630232703489238,
+      "median": 0.987347801222666,
+      "under_80": 0.03571428571428571,
+      "file_MB": 2.212107,
+      "ms_per_look_1_CPU": 22.23641872406006
+    },
+    {
+      "method": "PetCut large, one look",
+      "mean_IoU": 0.9653192847728808,
+      "low": 0.9625904328205245,
+      "high": 0.9679276902773358,
+      "median": 0.9908910656988441,
+      "under_80": 0.036813186813186814,
+      "file_MB": 7.801914,
+      "ms_per_look_1_CPU": 30.780601501464844
+    },
+    {
+      "method": "PetCut large, two looks",
+      "mean_IoU": 0.9691266983468062,
+      "low": 0.9667740982632945,
+      "high": 0.9715485281298181,
+      "median": 0.9929343833547781,
+      "under_80": 0.031043956043956045,
+      "file_MB": 7.801914,
+      "ms_per_look_1_CPU": 30.780601501464844
+    }
+  ],
+  "picked": "small",
+  "by_group": {
+    "kind": {
+      "cat": 0.9518,
+      "dog": 0.9644
+    },
+    "fills": {
+      "under 15%": 0.953,
+      "15 to 30%": 0.957,
+      "30 to 50%": 0.961,
+      "over 50%": 0.9631
+    },
+    "fur": {
+      "darkest": 0.9584,
+      "dark": 0.9588,
+      "light": 0.9597,
+      "lightest": 0.9644
+    }
+  },
+  "checker": {
+    "auc": {
+      "checker": 0.8545,
+      "only 'area'": 0.5131,
+      "only 'soft'": 0.8301,
+      "only 'sure'": 0.7784,
+      "only 'agree'": 0.7515,
+      "only 'whole'": 0.6407,
+      "only 'round'": 0.5779,
+      "only 'touch'": 0.5194,
+      "only 'pet'": 0.5698
+    },
+    "clean_before": 0.8967813540510544,
+    "clean_after": 0.948051948051948,
+    "kept": 0.8546059933407325,
+    "iou_before": 0.9611384577745573,
+    "iou_after": 0.9751771901700569
+  },
+  "pet_gate": {
+    "auc": 0.9998971170529876,
+    "pets_kept": 0.9986263736263736,
+    "objects_refused": 0.9868421052631579,
+    "petlike_refused": 0.7326732673267327
+  },
+  "limits": {
+    "pet": 0.5,
+    "sharp": 0.023916459642350674,
+    "good": 0.8533464062832092,
+    "poor": 0.48594227909938265,
+    "same": 26,
+    "cut": 0.3
+  },
+  "blur_refused": {
+    "untouched": 0.021153846153846155,
+    "1": 0.4575,
+    "2": 0.9875,
+    "3": 1.0,
+    "4": 1.0,
+    "6": 1.0
+  },
+  "pawpularity": {
+    "rmse": 19.300168109775587,
+    "rmse_guess_mean": 20.590951339153058
+  },
+  "photo_flags_auc": {
+    "Subject Focus": 0.877,
+    "Eyes": 0.829,
+    "Face": 0.89,
+    "Near": 0.896,
+    "Action": 0.651,
+    "Accessory": 0.776,
+    "Group": 0.896,
+    "Collage": 0.938,
+    "Human": 0.888,
+    "Occlusion": 0.898,
+    "Info": 0.836,
+    "Blur": 0.79
+  },
+  "picker": [
+    {
+      "rule": "Plain luck",
+      "finds_first_photo": 0.31285833333333335,
+      "low": null,
+      "high": null,
+      "right_in_a_pair": 0.5
+    },
+    {
+      "rule": "Sharpest photo",
+      "finds_first_photo": 0.3735694444444445,
+      "low": 0.36159090277777783,
+      "high": 0.3855504166666666,
+      "right_in_a_pair": 0.5725872885115012
+    },
+    {
+      "rule": "Biggest pet",
+      "finds_first_photo": 0.34188888888888885,
+      "low": 0.3299815277777778,
+      "high": 0.3537194444444444,
+      "right_in_a_pair": 0.532285659970851
+    },
+    {
+      "rule": "Cleanest cut-out",
+      "finds_first_photo": 0.3625555555555555,
+      "low": 0.35067666666666664,
+      "high": 0.37417347222222225,
+      "right_in_a_pair": 0.5578860655218301
+    },
+    {
+      "rule": "Pawpularity score",
+      "finds_first_photo": 0.3328055555555555,
+      "low": 0.32130416666666667,
+      "high": 0.34480763888888893,
+      "right_in_a_pair": 0.5264558646473607
+    },
+    {
+      "rule": "Picker, 15 simple facts",
+      "finds_first_photo": 0.41338888888888886,
+      "low": 0.4009708333333333,
+      "high": 0.42583472222222224,
+      "right_in_a_pair": 0.6128889170521513
+    },
+    {
+      "rule": "Picker, facts + network features",
+      "finds_first_photo": 0.4560555555555555,
+      "low": 0.4435541666666666,
+      "high": 0.46922222222222215,
+      "right_in_a_pair": 0.6473607502693112
+    }
+  ],
+  "picker_on_page": "Picker, facts + network features",
+  "picker_by_place": {
+    "1": 0.1749,
+    "2": -0.0362,
+    "3": -0.0678,
+    "4": -0.1034,
+    "5": -0.0949
+  },
+  "money_rm_per_1000_people": {
+    "gross": {
+      "cautious": 107.0,
+      "middle": 170.6,
+      "hopeful": 254.9
+    },
+    "fee": {
+      "cautious": 3.5,
+      "middle": 6.1,
+      "hopeful": 10.3
+    },
+    "running": {
+      "cautious": 0.9,
+      "middle": 1.7,
+      "hopeful": 2.7
+    },
+    "net": {
+      "cautious": 100.9,
+      "middle": 162.4,
+      "hopeful": 244.3
+    }
+  }
+}
